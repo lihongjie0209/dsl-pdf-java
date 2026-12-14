@@ -1,0 +1,23 @@
+{
+  "name": "01-default-column",
+  "width": 300,
+  "height": 200,
+  "root": {
+    "id": "root",
+    "style": {},
+    "children": [
+      {
+        "id": "a",
+        "style": {
+          "height": 40
+        }
+      },
+      {
+        "id": "b",
+        "style": {
+          "height": 60
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "11-measure",
+  "width": 300,
+  "height": 200,
+  "root": {
+    "id": "root",
+    "style": {
+      "padding": 10,
+      "alignItems": "flex-start"
+    },
+    "children": [
+      {
+        "id": "measured",
+        "style": {
+          "maxWidth": 100
+        },
+        "measure": {
+          "width": 150,
+          "height": 36
+        }
+      },
+      {
+        "id": "next",
+        "style": {
+          "height": 20
+        }
+      }
+    ]
+  }
+}

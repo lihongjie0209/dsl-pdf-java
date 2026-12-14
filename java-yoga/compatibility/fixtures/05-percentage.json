@@ -1,0 +1,32 @@
+{
+  "name": "05-percentage",
+  "width": 300,
+  "height": 200,
+  "root": {
+    "id": "root",
+    "style": {
+      "padding": "10%",
+      "flexDirection": "row"
+    },
+    "children": [
+      {
+        "id": "a",
+        "style": {
+          "width": "40%",
+          "height": "50%",
+          "marginLeft": "5%"
+        }
+      },
+      {
+        "id": "b",
+        "style": {
+          "width": "25%",
+          "height": 30
+        }
+      }
+    ]
+  },
+  "config": {
+    "pointScaleFactor": 0
+  }
+}

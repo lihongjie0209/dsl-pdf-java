@@ -1,0 +1,42 @@
+{
+  "pages": [
+    {
+      "width": 250,
+      "height": 200,
+      "nodes": [
+        {
+          "id": "row",
+          "type": "view",
+          "x": 15,
+          "y": 15,
+          "width": 220,
+          "height": 100
+        },
+        {
+          "id": "a",
+          "type": "view",
+          "x": 69.5,
+          "y": 90,
+          "width": 25,
+          "height": 20
+        },
+        {
+          "id": "b",
+          "type": "view",
+          "x": 101.5,
+          "y": 70,
+          "width": 40,
+          "height": 40
+        },
+        {
+          "id": "c",
+          "type": "view",
+          "x": 148.5,
+          "y": 80,
+          "width": 35,
+          "height": 30
+        }
+      ]
+    }
+  ]
+}

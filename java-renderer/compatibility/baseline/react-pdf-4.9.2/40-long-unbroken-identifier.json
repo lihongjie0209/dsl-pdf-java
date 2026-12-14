@@ -1,0 +1,27 @@
+{
+  "pages": [
+    {
+      "width": 145,
+      "height": 240,
+      "nodes": [
+        {
+          "id": "identifier",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 113,
+          "height": 151.2,
+          "lines": [
+            "ABCDE-",
+            "FGHIJKLMNOPQRSTU-",
+            "VWXYZ0123456789ABCDE-",
+            "FGHIJKLMNOPQRSTU-",
+            "VWXYZ0123456789ABCDE-",
+            "FGHIJKLMNOPQRSTU-",
+            "VWXYZ0123456789"
+          ]
+        }
+      ]
+    }
+  ]
+}

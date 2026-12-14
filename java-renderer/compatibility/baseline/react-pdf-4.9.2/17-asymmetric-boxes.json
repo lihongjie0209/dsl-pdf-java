@@ -1,0 +1,50 @@
+{
+  "pages": [
+    {
+      "width": 260,
+      "height": 200,
+      "nodes": [
+        {
+          "id": "outer",
+          "type": "view",
+          "x": 14,
+          "y": 15,
+          "width": 180,
+          "height": 90
+        },
+        {
+          "id": "child-a",
+          "type": "view",
+          "x": 37,
+          "y": 25,
+          "width": 138,
+          "height": 25
+        },
+        {
+          "id": "child-b",
+          "type": "view",
+          "x": 34,
+          "y": 54,
+          "width": 90,
+          "height": 35
+        },
+        {
+          "id": "grandchild",
+          "type": "view",
+          "x": 37,
+          "y": 57,
+          "width": 84,
+          "height": 10
+        },
+        {
+          "id": "after",
+          "type": "view",
+          "x": 10,
+          "y": 114,
+          "width": 100,
+          "height": 15
+        }
+      ]
+    }
+  ]
+}

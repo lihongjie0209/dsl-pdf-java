@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "width": 280,
+      "height": 240,
+      "nodes": [
+        {
+          "id": "title",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 248,
+          "height": 25.2,
+          "lines": [
+            "项目数量金额"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "view",
+          "x": 16,
+          "y": 49.2,
+          "width": 248,
+          "height": 62.8
+        },
+        {
+          "id": "summary-text",
+          "type": "text",
+          "x": 24,
+          "y": 57.2,
+          "width": 130,
+          "height": 46.8,
+          "lines": [
+            "Java office",
+            "Amount 100.00"
+          ]
+        },
+        {
+          "id": "summary-image",
+          "type": "image",
+          "x": 164,
+          "y": 57.2,
+          "width": 72,
+          "height": 36
+        },
+        {
+          "id": "body",
+          "type": "text",
+          "x": 16,
+          "y": 120,
+          "width": 248,
+          "height": 46.8,
+          "lines": [
+            "中文排版测试",
+            "自动分页字体回退"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 220,
+      "height": 160,
+      "nodes": [
+        {
+          "id": "end",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 188,
+          "height": 21,
+          "lines": [
+            "内容结束 Java"
+          ]
+        }
+      ]
+    }
+  ]
+}

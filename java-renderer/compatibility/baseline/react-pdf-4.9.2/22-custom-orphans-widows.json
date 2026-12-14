@@ -1,0 +1,45 @@
+{
+  "pages": [
+    {
+      "width": 260,
+      "height": 75,
+      "nodes": [
+        {
+          "id": "lines",
+          "type": "text",
+          "x": 10,
+          "y": 10,
+          "width": 240,
+          "height": 50,
+          "lines": [
+            "Line 1",
+            "Line 2",
+            "Line 3",
+            "Line 4",
+            "Line 5"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 260,
+      "height": 75,
+      "nodes": [
+        {
+          "id": "lines",
+          "type": "text",
+          "x": 10,
+          "y": 10,
+          "width": 240,
+          "height": 40,
+          "lines": [
+            "Line 6",
+            "Line 7",
+            "Line 8",
+            "Line 9"
+          ]
+        }
+      ]
+    }
+  ]
+}

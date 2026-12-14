@@ -1,0 +1,31 @@
+{
+  "name": "08-rtl-row",
+  "width": 300,
+  "height": 200,
+  "root": {
+    "id": "root",
+    "style": {
+      "flexDirection": "row",
+      "paddingStart": 10,
+      "gap": 5
+    },
+    "children": [
+      {
+        "id": "a",
+        "style": {
+          "width": 40,
+          "height": 20,
+          "marginStart": 3
+        }
+      },
+      {
+        "id": "b",
+        "style": {
+          "width": 60,
+          "height": 30
+        }
+      }
+    ]
+  },
+  "direction": "RTL"
+}

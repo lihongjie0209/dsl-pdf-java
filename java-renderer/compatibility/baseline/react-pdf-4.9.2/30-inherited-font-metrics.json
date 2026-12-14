@@ -1,0 +1,51 @@
+{
+  "pages": [
+    {
+      "width": 280,
+      "height": 240,
+      "nodes": [
+        {
+          "id": "parent",
+          "type": "view",
+          "x": 16,
+          "y": 16,
+          "width": 248,
+          "height": 62.5313
+        },
+        {
+          "id": "small",
+          "type": "text",
+          "x": 25,
+          "y": 25,
+          "width": 230,
+          "height": 11.7188,
+          "lines": [
+            "Natural small"
+          ]
+        },
+        {
+          "id": "large",
+          "type": "text",
+          "x": 25,
+          "y": 36.7188,
+          "width": 230,
+          "height": 21.0938,
+          "lines": [
+            "Natural large"
+          ]
+        },
+        {
+          "id": "small-again",
+          "type": "text",
+          "x": 25,
+          "y": 57.8125,
+          "width": 230,
+          "height": 11.7188,
+          "lines": [
+            "Natural small again"
+          ]
+        }
+      ]
+    }
+  ]
+}

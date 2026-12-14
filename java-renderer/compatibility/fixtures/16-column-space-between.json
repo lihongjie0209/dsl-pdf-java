@@ -1,0 +1,58 @@
+{
+  "name": "16-column-space-between",
+  "fonts": [
+    {
+      "family": "Roboto",
+      "path": "../../../fixtures/fonts/Roboto-Regular.ttf",
+      "sha256": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95"
+    }
+  ],
+  "pages": [
+    {
+      "width": 260,
+      "height": 220,
+      "style": {
+        "padding": 10
+      },
+      "children": [
+        {
+          "type": "view",
+          "id": "column",
+          "style": {
+            "height": 170,
+            "padding": 10,
+            "borderWidth": 1,
+            "justifyContent": "space-between",
+            "alignItems": "flex-end"
+          },
+          "children": [
+            {
+              "type": "view",
+              "id": "top",
+              "style": {
+                "width": 80,
+                "height": 20
+              }
+            },
+            {
+              "type": "view",
+              "id": "middle",
+              "style": {
+                "width": 100,
+                "height": 30
+              }
+            },
+            {
+              "type": "view",
+              "id": "bottom",
+              "style": {
+                "width": 60,
+                "height": 25
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

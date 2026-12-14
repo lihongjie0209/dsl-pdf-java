@@ -1,0 +1,42 @@
+{
+  "pages": [
+    {
+      "width": 280,
+      "height": 240,
+      "nodes": [
+        {
+          "id": "row",
+          "type": "view",
+          "x": 16,
+          "y": 16,
+          "width": 248,
+          "height": 70
+        },
+        {
+          "id": "ffi",
+          "type": "text",
+          "x": 25,
+          "y": 25,
+          "width": 100,
+          "height": 52,
+          "lines": [
+            "office",
+            "affinity"
+          ]
+        },
+        {
+          "id": "kern",
+          "type": "text",
+          "x": 133,
+          "y": 25,
+          "width": 100,
+          "height": 52,
+          "lines": [
+            "AVATAR",
+            "To WA"
+          ]
+        }
+      ]
+    }
+  ]
+}

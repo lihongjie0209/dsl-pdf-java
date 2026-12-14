@@ -1,0 +1,525 @@
+{
+  "pages": [
+    {
+      "width": 200,
+      "height": 130,
+      "nodes": [
+        {
+          "id": "paragraph-01",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 01 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-02",
+          "type": "text",
+          "x": 16,
+          "y": 28.8,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 02 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-03",
+          "type": "text",
+          "x": 16,
+          "y": 41.6,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 03 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-04",
+          "type": "text",
+          "x": 16,
+          "y": 54.4,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 04 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-05",
+          "type": "text",
+          "x": 16,
+          "y": 67.2,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 05 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-06",
+          "type": "text",
+          "x": 16,
+          "y": 80,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 06 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-07",
+          "type": "text",
+          "x": 16,
+          "y": 92.8,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 07 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-08",
+          "type": "text",
+          "x": 16,
+          "y": 105.6,
+          "width": 168,
+          "height": 0,
+          "lines": []
+        }
+      ]
+    },
+    {
+      "width": 200,
+      "height": 130,
+      "nodes": [
+        {
+          "id": "paragraph-08",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 08 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-09",
+          "type": "text",
+          "x": 16,
+          "y": 28.8,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 09 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-10",
+          "type": "text",
+          "x": 16,
+          "y": 41.6,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 10 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-11",
+          "type": "text",
+          "x": 16,
+          "y": 54.4,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 11 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-12",
+          "type": "text",
+          "x": 16,
+          "y": 67.2,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 12 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-13",
+          "type": "text",
+          "x": 16,
+          "y": 80,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 13 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-14",
+          "type": "text",
+          "x": 16,
+          "y": 92.8,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 14 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-15",
+          "type": "text",
+          "x": 16,
+          "y": 105.6,
+          "width": 168,
+          "height": 0,
+          "lines": []
+        }
+      ]
+    },
+    {
+      "width": 200,
+      "height": 130,
+      "nodes": [
+        {
+          "id": "paragraph-15",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 15 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-16",
+          "type": "text",
+          "x": 16,
+          "y": 28.8,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 16 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-17",
+          "type": "text",
+          "x": 16,
+          "y": 41.6,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 17 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-18",
+          "type": "text",
+          "x": 16,
+          "y": 54.4,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 18 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-19",
+          "type": "text",
+          "x": 16,
+          "y": 67.2,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 19 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-20",
+          "type": "text",
+          "x": 16,
+          "y": 80,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 20 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-21",
+          "type": "text",
+          "x": 16,
+          "y": 92.8,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 21 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-22",
+          "type": "text",
+          "x": 16,
+          "y": 105.6,
+          "width": 168,
+          "height": 0,
+          "lines": []
+        }
+      ]
+    },
+    {
+      "width": 200,
+      "height": 130,
+      "nodes": [
+        {
+          "id": "paragraph-22",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 22 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-23",
+          "type": "text",
+          "x": 16,
+          "y": 28.8,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 23 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-24",
+          "type": "text",
+          "x": 16,
+          "y": 41.6,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 24 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-25",
+          "type": "text",
+          "x": 16,
+          "y": 54.4,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 25 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-26",
+          "type": "text",
+          "x": 16,
+          "y": 67.2,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 26 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-27",
+          "type": "text",
+          "x": 16,
+          "y": 80,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 27 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-28",
+          "type": "text",
+          "x": 16,
+          "y": 92.8,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 28 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-29",
+          "type": "text",
+          "x": 16,
+          "y": 105.6,
+          "width": 168,
+          "height": 0,
+          "lines": []
+        }
+      ]
+    },
+    {
+      "width": 200,
+      "height": 130,
+      "nodes": [
+        {
+          "id": "paragraph-29",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 29 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-30",
+          "type": "text",
+          "x": 16,
+          "y": 28.8,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 30 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-31",
+          "type": "text",
+          "x": 16,
+          "y": 41.6,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 31 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-32",
+          "type": "text",
+          "x": 16,
+          "y": 54.4,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 32 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-33",
+          "type": "text",
+          "x": 16,
+          "y": 67.2,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 33 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-34",
+          "type": "text",
+          "x": 16,
+          "y": 80,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 34 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-35",
+          "type": "text",
+          "x": 16,
+          "y": 92.8,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 35 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-36",
+          "type": "text",
+          "x": 16,
+          "y": 105.6,
+          "width": 168,
+          "height": 0,
+          "lines": []
+        }
+      ]
+    },
+    {
+      "width": 200,
+      "height": 130,
+      "nodes": [
+        {
+          "id": "paragraph-36",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 36 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-37",
+          "type": "text",
+          "x": 16,
+          "y": 28.8,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 37 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-38",
+          "type": "text",
+          "x": 16,
+          "y": 41.6,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 38 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-39",
+          "type": "text",
+          "x": 16,
+          "y": 54.4,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 39 office affinity"
+          ]
+        },
+        {
+          "id": "paragraph-40",
+          "type": "text",
+          "x": 16,
+          "y": 67.2,
+          "width": 168,
+          "height": 10.8,
+          "lines": [
+            "Paragraph 40 office affinity"
+          ]
+        }
+      ]
+    }
+  ]
+}

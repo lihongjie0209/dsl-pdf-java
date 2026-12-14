@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {
+      "id": "root",
+      "left": 0,
+      "top": 0,
+      "width": 300,
+      "height": 200
+    },
+    {
+      "id": "flow",
+      "left": 10,
+      "top": 10,
+      "width": 280,
+      "height": 40
+    },
+    {
+      "id": "absolute",
+      "left": 238,
+      "top": 155,
+      "width": 50,
+      "height": 30
+    }
+  ]
+}

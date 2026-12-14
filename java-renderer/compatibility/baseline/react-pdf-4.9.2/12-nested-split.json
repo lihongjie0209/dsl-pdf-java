@@ -1,0 +1,64 @@
+{
+  "pages": [
+    {
+      "width": 200,
+      "height": 110,
+      "nodes": [
+        {
+          "id": "container",
+          "type": "view",
+          "x": 10,
+          "y": 10,
+          "width": 180,
+          "height": 90
+        },
+        {
+          "id": "nested-lines",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 168,
+          "height": 84,
+          "lines": [
+            "Line 1",
+            "Line 2",
+            "Line 3",
+            "Line 4",
+            "Line 5",
+            "Line 6",
+            "Line 7"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 200,
+      "height": 110,
+      "nodes": [
+        {
+          "id": "container",
+          "type": "view",
+          "x": 10,
+          "y": 10,
+          "width": 180,
+          "height": 66
+        },
+        {
+          "id": "nested-lines",
+          "type": "text",
+          "x": 16,
+          "y": 10,
+          "width": 168,
+          "height": 60,
+          "lines": [
+            "Line 8",
+            "Line 9",
+            "Line 10",
+            "Line 11",
+            "Line 12"
+          ]
+        }
+      ]
+    }
+  ]
+}

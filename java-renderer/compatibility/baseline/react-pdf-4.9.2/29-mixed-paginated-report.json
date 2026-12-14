@@ -1,0 +1,279 @@
+{
+  "pages": [
+    {
+      "width": 300,
+      "height": 190,
+      "nodes": [
+        {
+          "id": "title",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 268,
+          "height": 20,
+          "lines": [
+            "Mixed report"
+          ]
+        },
+        {
+          "id": "introduction",
+          "type": "text",
+          "x": 16,
+          "y": 46,
+          "width": 268,
+          "height": 24,
+          "lines": [
+            "First report line",
+            "Second report line"
+          ]
+        },
+        {
+          "id": "detail-1",
+          "type": "view",
+          "x": 16,
+          "y": 78,
+          "width": 268,
+          "height": 28
+        },
+        {
+          "id": "label-1",
+          "type": "text",
+          "x": 21,
+          "y": 83,
+          "width": 100,
+          "height": 18,
+          "lines": [
+            "Item 1"
+          ]
+        },
+        {
+          "id": "value-1",
+          "type": "text",
+          "x": 121,
+          "y": 83,
+          "width": 80,
+          "height": 18,
+          "lines": [
+            "Qty 2"
+          ]
+        },
+        {
+          "id": "detail-2",
+          "type": "view",
+          "x": 16,
+          "y": 109,
+          "width": 268,
+          "height": 28
+        },
+        {
+          "id": "label-2",
+          "type": "text",
+          "x": 21,
+          "y": 114,
+          "width": 100,
+          "height": 18,
+          "lines": [
+            "Item 2"
+          ]
+        },
+        {
+          "id": "value-2",
+          "type": "text",
+          "x": 121,
+          "y": 114,
+          "width": 80,
+          "height": 18,
+          "lines": [
+            "Qty 2"
+          ]
+        },
+        {
+          "id": "detail-3",
+          "type": "view",
+          "x": 16,
+          "y": 140,
+          "width": 268,
+          "height": 28
+        },
+        {
+          "id": "label-3",
+          "type": "text",
+          "x": 21,
+          "y": 145,
+          "width": 100,
+          "height": 18,
+          "lines": [
+            "Item 3"
+          ]
+        },
+        {
+          "id": "value-3",
+          "type": "text",
+          "x": 121,
+          "y": 145,
+          "width": 80,
+          "height": 18,
+          "lines": [
+            "Qty 2"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 300,
+      "height": 190,
+      "nodes": [
+        {
+          "id": "detail-4",
+          "type": "view",
+          "x": 16,
+          "y": 16,
+          "width": 268,
+          "height": 28
+        },
+        {
+          "id": "label-4",
+          "type": "text",
+          "x": 21,
+          "y": 21,
+          "width": 100,
+          "height": 18,
+          "lines": [
+            "Item 4"
+          ]
+        },
+        {
+          "id": "value-4",
+          "type": "text",
+          "x": 121,
+          "y": 21,
+          "width": 80,
+          "height": 18,
+          "lines": [
+            "Qty 2"
+          ]
+        },
+        {
+          "id": "detail-5",
+          "type": "view",
+          "x": 16,
+          "y": 47,
+          "width": 268,
+          "height": 28
+        },
+        {
+          "id": "label-5",
+          "type": "text",
+          "x": 21,
+          "y": 52,
+          "width": 100,
+          "height": 18,
+          "lines": [
+            "Item 5"
+          ]
+        },
+        {
+          "id": "value-5",
+          "type": "text",
+          "x": 121,
+          "y": 52,
+          "width": 80,
+          "height": 18,
+          "lines": [
+            "Qty 2"
+          ]
+        },
+        {
+          "id": "detail-6",
+          "type": "view",
+          "x": 16,
+          "y": 78,
+          "width": 268,
+          "height": 28
+        },
+        {
+          "id": "label-6",
+          "type": "text",
+          "x": 21,
+          "y": 83,
+          "width": 100,
+          "height": 18,
+          "lines": [
+            "Item 6"
+          ]
+        },
+        {
+          "id": "value-6",
+          "type": "text",
+          "x": 121,
+          "y": 83,
+          "width": 80,
+          "height": 18,
+          "lines": [
+            "Qty 2"
+          ]
+        },
+        {
+          "id": "detail-7",
+          "type": "view",
+          "x": 16,
+          "y": 109,
+          "width": 268,
+          "height": 28
+        },
+        {
+          "id": "label-7",
+          "type": "text",
+          "x": 21,
+          "y": 114,
+          "width": 100,
+          "height": 18,
+          "lines": [
+            "Item 7"
+          ]
+        },
+        {
+          "id": "value-7",
+          "type": "text",
+          "x": 121,
+          "y": 114,
+          "width": 80,
+          "height": 18,
+          "lines": [
+            "Qty 2"
+          ]
+        },
+        {
+          "id": "detail-8",
+          "type": "view",
+          "x": 16,
+          "y": 140,
+          "width": 268,
+          "height": 28
+        },
+        {
+          "id": "label-8",
+          "type": "text",
+          "x": 21,
+          "y": 145,
+          "width": 100,
+          "height": 18,
+          "lines": [
+            "Item 8"
+          ]
+        },
+        {
+          "id": "value-8",
+          "type": "text",
+          "x": 121,
+          "y": 145,
+          "width": 80,
+          "height": 18,
+          "lines": [
+            "Qty 2"
+          ]
+        }
+      ]
+    }
+  ]
+}

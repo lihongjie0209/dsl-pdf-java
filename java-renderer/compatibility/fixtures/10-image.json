@@ -1,0 +1,31 @@
+{
+  "name": "10-image",
+  "pages": [
+    {
+      "width": 200,
+      "height": 180,
+      "style": {
+        "padding": 10
+      },
+      "children": [
+        {
+          "type": "image",
+          "id": "photo",
+          "src": "pixel.png",
+          "style": {
+            "width": 80,
+            "height": 40,
+            "marginBottom": 5
+          }
+        },
+        {
+          "type": "view",
+          "id": "after-image",
+          "style": {
+            "height": 20
+          }
+        }
+      ]
+    }
+  ]
+}

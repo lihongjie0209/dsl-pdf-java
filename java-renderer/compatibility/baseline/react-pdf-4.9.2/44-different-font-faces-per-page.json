@@ -1,0 +1,38 @@
+{
+  "pages": [
+    {
+      "width": 280,
+      "height": 240,
+      "nodes": [
+        {
+          "id": "bold-page",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 248,
+          "height": 25.2,
+          "lines": [
+            "Bold office AVATAR"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 240,
+      "height": 180,
+      "nodes": [
+        {
+          "id": "italic-page",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 208,
+          "height": 21,
+          "lines": [
+            "Italic office affinity"
+          ]
+        }
+      ]
+    }
+  ]
+}

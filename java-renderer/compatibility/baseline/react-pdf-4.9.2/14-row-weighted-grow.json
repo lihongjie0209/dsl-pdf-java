@@ -1,0 +1,42 @@
+{
+  "pages": [
+    {
+      "width": 260,
+      "height": 200,
+      "nodes": [
+        {
+          "id": "row",
+          "type": "view",
+          "x": 10,
+          "y": 10,
+          "width": 240,
+          "height": 80
+        },
+        {
+          "id": "grow-1",
+          "type": "view",
+          "x": 16,
+          "y": 40,
+          "width": 35.3333,
+          "height": 20
+        },
+        {
+          "id": "grow-2",
+          "type": "view",
+          "x": 59.3333,
+          "y": 40,
+          "width": 70.6667,
+          "height": 20
+        },
+        {
+          "id": "grow-3",
+          "type": "view",
+          "x": 138,
+          "y": 40,
+          "width": 106,
+          "height": 20
+        }
+      ]
+    }
+  ]
+}

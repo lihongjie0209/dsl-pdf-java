@@ -1,0 +1,42 @@
+{
+  "pages": [
+    {
+      "width": 260,
+      "height": 200,
+      "nodes": [
+        {
+          "id": "row",
+          "type": "view",
+          "x": 10,
+          "y": 10,
+          "width": 240,
+          "height": 70
+        },
+        {
+          "id": "shrink-a",
+          "type": "view",
+          "x": 20,
+          "y": 35,
+          "width": 80,
+          "height": 20
+        },
+        {
+          "id": "shrink-b",
+          "type": "view",
+          "x": 110,
+          "y": 30,
+          "width": 40,
+          "height": 30
+        },
+        {
+          "id": "shrink-c",
+          "type": "view",
+          "x": 160,
+          "y": 25,
+          "width": 80,
+          "height": 40
+        }
+      ]
+    }
+  ]
+}

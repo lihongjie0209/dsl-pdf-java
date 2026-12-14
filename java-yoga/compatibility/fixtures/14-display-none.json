@@ -1,0 +1,33 @@
+{
+  "name": "14-display-none",
+  "width": 300,
+  "height": 200,
+  "root": {
+    "id": "root",
+    "style": {},
+    "children": [
+      {
+        "id": "hidden",
+        "style": {
+          "height": 80,
+          "display": "none"
+        },
+        "children": [
+          {
+            "id": "hidden-child",
+            "style": {
+              "width": 30,
+              "height": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "visible",
+        "style": {
+          "height": 40
+        }
+      }
+    ]
+  }
+}

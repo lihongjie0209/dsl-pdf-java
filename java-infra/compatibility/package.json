@@ -1,0 +1,7 @@
+{
+  "name": "reactpdf-foundation-reference",
+  "private": true,
+  "type": "module",
+  "scripts": { "reference": "node reference.mjs" },
+  "dependencies": { "fontkit": "3.0.0", "bidi-js": "1.0.3" }
+}

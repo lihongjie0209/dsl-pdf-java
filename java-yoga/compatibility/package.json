@@ -1,0 +1,7 @@
+{
+  "name": "java-yoga-parity",
+  "private": true,
+  "type": "module",
+  "scripts": { "reference": "node reference.mjs", "compare": "node compare.mjs", "test": "node --test compare.test.mjs" },
+  "dependencies": { "yoga-layout": "3.2.1" }
+}

@@ -1,0 +1,417 @@
+{
+  "shaping": [
+    {
+      "name": "latin",
+      "unitsPerEm": 2048,
+      "glyphs": [
+        {
+          "glyphId": 44,
+          "xAdvance": 1460,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 73,
+          "xAdvance": 1085,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 80,
+          "xAdvance": 497,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 80,
+          "xAdvance": 497,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 83,
+          "xAdvance": 1168,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 4,
+          "xAdvance": 507,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 46,
+          "xAdvance": 1130,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 69,
+          "xAdvance": 1099,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 90,
+          "xAdvance": 977,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 69,
+          "xAdvance": 1114,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        }
+      ]
+    },
+    {
+      "name": "ligature",
+      "unitsPerEm": 2048,
+      "glyphs": [
+        {
+          "glyphId": 83,
+          "xAdvance": 1168,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 446,
+          "xAdvance": 1748,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 71,
+          "xAdvance": 1072,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 73,
+          "xAdvance": 1085,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        }
+      ]
+    },
+    {
+      "name": "ligature-off",
+      "unitsPerEm": 2048,
+      "glyphs": [
+        {
+          "glyphId": 83,
+          "xAdvance": 1168,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 74,
+          "xAdvance": 711,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 74,
+          "xAdvance": 711,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 77,
+          "xAdvance": 497,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 71,
+          "xAdvance": 1072,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 73,
+          "xAdvance": 1085,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        }
+      ]
+    },
+    {
+      "name": "kerning",
+      "unitsPerEm": 2048,
+      "glyphs": [
+        {
+          "glyphId": 37,
+          "xAdvance": 1249,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 58,
+          "xAdvance": 1228,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 37,
+          "xAdvance": 1207,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 56,
+          "xAdvance": 1143,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 37,
+          "xAdvance": 1336,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 54,
+          "xAdvance": 1261,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        }
+      ]
+    },
+    {
+      "name": "kerning-off",
+      "unitsPerEm": 2048,
+      "glyphs": [
+        {
+          "glyphId": 37,
+          "xAdvance": 1336,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 58,
+          "xAdvance": 1303,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 37,
+          "xAdvance": 1336,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 56,
+          "xAdvance": 1222,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 37,
+          "xAdvance": 1336,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 54,
+          "xAdvance": 1261,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        }
+      ]
+    },
+    {
+      "name": "combining",
+      "unitsPerEm": 2048,
+      "glyphs": [
+        {
+          "glyphId": 675,
+          "xAdvance": 1085,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        }
+      ]
+    },
+    {
+      "name": "surrogate-missing-glyph",
+      "unitsPerEm": 2048,
+      "glyphs": [
+        {
+          "glyphId": 37,
+          "xAdvance": 1336,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 0,
+          "xAdvance": 908,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 38,
+          "xAdvance": 1275,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        }
+      ]
+    },
+    {
+      "name": "arabic",
+      "unitsPerEm": 1000,
+      "glyphs": [
+        {
+          "glyphId": 764,
+          "xAdvance": 484,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 700,
+          "xAdvance": 599,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        },
+        {
+          "glyphId": 1070,
+          "xAdvance": 784,
+          "yAdvance": 0,
+          "xOffset": 0,
+          "yOffset": 0
+        }
+      ]
+    }
+  ],
+  "bidi": [
+    {
+      "name": "latin-hebrew",
+      "runs": [
+        {
+          "start": 0,
+          "end": 4,
+          "level": 0
+        },
+        {
+          "start": 4,
+          "end": 8,
+          "level": 1
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "level": 2
+        },
+        {
+          "start": 11,
+          "end": 15,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "name": "latin-arabic",
+      "runs": [
+        {
+          "start": 0,
+          "end": 6,
+          "level": 0
+        },
+        {
+          "start": 6,
+          "end": 14,
+          "level": 1
+        },
+        {
+          "start": 14,
+          "end": 17,
+          "level": 2
+        },
+        {
+          "start": 17,
+          "end": 23,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "name": "rtl-paragraph",
+      "runs": [
+        {
+          "start": 0,
+          "end": 4,
+          "level": 1
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "level": 2
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "name": "emoji-combining",
+      "runs": [
+        {
+          "start": 0,
+          "end": 3,
+          "level": 0
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "level": 1
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "level": 0
+        }
+      ]
+    }
+  ]
+}

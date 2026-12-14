@@ -1,0 +1,41 @@
+{
+  "pages": [
+    {
+      "width": 280,
+      "height": 240,
+      "nodes": [
+        {
+          "id": "constraints",
+          "type": "view",
+          "x": 16,
+          "y": 16,
+          "width": 248,
+          "height": 95.6
+        },
+        {
+          "id": "maximum",
+          "type": "text",
+          "x": 23,
+          "y": 23,
+          "width": 55.1484,
+          "height": 50.4,
+          "lines": [
+            "Max width",
+            "Hard line"
+          ]
+        },
+        {
+          "id": "minimum",
+          "type": "text",
+          "x": 23,
+          "y": 79.4,
+          "width": 110,
+          "height": 25.2,
+          "lines": [
+            "Min width"
+          ]
+        }
+      ]
+    }
+  ]
+}

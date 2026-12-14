@@ -1,0 +1,28 @@
+{
+  "name": "12-web-defaults",
+  "width": 300,
+  "height": 200,
+  "root": {
+    "id": "root",
+    "style": {},
+    "children": [
+      {
+        "id": "a",
+        "style": {
+          "width": 200,
+          "height": 40
+        }
+      },
+      {
+        "id": "b",
+        "style": {
+          "width": 200,
+          "height": 50
+        }
+      }
+    ]
+  },
+  "config": {
+    "useWebDefaults": true
+  }
+}

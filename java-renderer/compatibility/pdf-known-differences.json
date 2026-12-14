@@ -1,0 +1,85 @@
+{
+  "37-combining-clusters-hard-lines": {
+    "explanation": "Original React PDF 4.9.2 extraction drops a combining diaeresis from the source grapheme; Java retains the original UTF-16 grapheme. Both entire reader outputs are pinned, not normalized or ignored.",
+    "reference": [
+      [
+        {
+          "text": "x̣́",
+          "bounds": {
+            "xMin": 16.0,
+            "yMin": 16.0,
+            "xMax": 24.920898,
+            "yMax": 37.09375
+          }
+        },
+        {
+          "text": "á",
+          "bounds": {
+            "xMin": 16.0,
+            "yMin": 44.8,
+            "xMax": 25.791016,
+            "yMax": 65.89375
+          }
+        },
+        {
+          "text": "é",
+          "bounds": {
+            "xMin": 30.24707,
+            "yMin": 44.8,
+            "xMax": 39.783203,
+            "yMax": 65.89375
+          }
+        },
+        {
+          "text": "A",
+          "bounds": {
+            "xMin": 16.0,
+            "yMin": 73.6,
+            "xMax": 27.742188,
+            "yMax": 94.69375
+          }
+        }
+      ]
+    ],
+    "java": [
+      [
+        {
+          "text": "x̣́",
+          "bounds": {
+            "xMin": 16.0,
+            "yMin": 16.000001,
+            "xMax": 24.920898,
+            "yMax": 37.093751
+          }
+        },
+        {
+          "text": "á",
+          "bounds": {
+            "xMin": 16.0,
+            "yMin": 44.800001,
+            "xMax": 25.791015,
+            "yMax": 65.893751
+          }
+        },
+        {
+          "text": "é",
+          "bounds": {
+            "xMin": 30.24707,
+            "yMin": 44.800001,
+            "xMax": 39.783203,
+            "yMax": 65.893751
+          }
+        },
+        {
+          "text": "Ä",
+          "bounds": {
+            "xMin": 16.0,
+            "yMin": 73.600001,
+            "xMax": 27.742188,
+            "yMax": 94.693751
+          }
+        }
+      ]
+    ]
+  }
+}

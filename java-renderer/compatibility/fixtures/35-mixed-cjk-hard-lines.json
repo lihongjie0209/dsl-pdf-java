@@ -1,0 +1,32 @@
+{
+  "name": "35-mixed-cjk-hard-lines",
+  "fonts": [
+    {
+      "family": "CJK",
+      "path": "../fonts/ReactPdfTestCJK-Regular.ttf",
+      "sha256": "9c75db15b66f547ca6ed4cf8177629c34593989bee1cdf7a684e990e35e6233d"
+    }
+  ],
+  "pages": [
+    {
+      "width": 280,
+      "height": 240,
+      "style": {
+        "padding": 16,
+        "fontFamily": "Roboto",
+        "fontSize": 12
+      },
+      "children": [
+        {
+          "type": "text",
+          "id": "mixed",
+          "text": "中文排版测试 Java\n采购合同 office\n订单编号 Java-2026\n金额人民币 100.00",
+          "style": {
+            "fontFamily": "CJK",
+            "lineHeight": 1.5
+          }
+        }
+      ]
+    }
+  ]
+}

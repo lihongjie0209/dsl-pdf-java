@@ -1,0 +1,14 @@
+{
+  "pages": [
+    {
+      "width": 200,
+      "height": 300,
+      "nodes": []
+    },
+    {
+      "width": 300,
+      "height": 200,
+      "nodes": []
+    }
+  ]
+}

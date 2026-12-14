@@ -1,0 +1,27 @@
+{
+  "name": "13-aspect-ratio",
+  "width": 300,
+  "height": 200,
+  "root": {
+    "id": "root",
+    "style": {
+      "alignItems": "flex-start"
+    },
+    "children": [
+      {
+        "id": "a",
+        "style": {
+          "width": 100,
+          "aspectRatio": 2
+        }
+      },
+      {
+        "id": "b",
+        "style": {
+          "height": 30,
+          "aspectRatio": 1.5
+        }
+      }
+    ]
+  }
+}

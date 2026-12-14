@@ -1,0 +1,37 @@
+{
+  "pages": [
+    {
+      "width": 180,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "full",
+          "type": "view",
+          "x": 10,
+          "y": 10,
+          "width": 160,
+          "height": 100
+        }
+      ]
+    },
+    {
+      "width": 180,
+      "height": 120,
+      "nodes": []
+    },
+    {
+      "width": 180,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "break-next",
+          "type": "view",
+          "x": 10,
+          "y": 10,
+          "width": 160,
+          "height": 20
+        }
+      ]
+    }
+  ]
+}

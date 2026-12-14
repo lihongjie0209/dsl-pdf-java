@@ -1,0 +1,74 @@
+{
+  "pages": [
+    {
+      "width": 200,
+      "height": 150,
+      "nodes": [
+        {
+          "id": "page-one",
+          "type": "text",
+          "x": 20,
+          "y": 20,
+          "width": 160,
+          "height": 14,
+          "lines": [
+            "Page one"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 300,
+      "height": 160,
+      "nodes": [
+        {
+          "id": "landscape-row",
+          "type": "view",
+          "x": 10,
+          "y": 10,
+          "width": 280,
+          "height": 60
+        },
+        {
+          "id": "landscape-left",
+          "type": "view",
+          "x": 10,
+          "y": 40,
+          "width": 70,
+          "height": 30
+        },
+        {
+          "id": "landscape-right",
+          "type": "view",
+          "x": 240,
+          "y": 50,
+          "width": 50,
+          "height": 20
+        }
+      ]
+    },
+    {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "last-lines",
+          "type": "text",
+          "x": 20,
+          "y": 20,
+          "width": 160,
+          "height": 70,
+          "lines": [
+            "Last 1",
+            "Last 2",
+            "Last 3",
+            "Last 4",
+            "Last 5",
+            "Last 6",
+            "Last 7"
+          ]
+        }
+      ]
+    }
+  ]
+}

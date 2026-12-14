@@ -1,0 +1,331 @@
+{
+  "name": "29-mixed-paginated-report",
+  "fonts": [
+    {
+      "family": "Roboto",
+      "path": "../../../fixtures/fonts/Roboto-Regular.ttf",
+      "sha256": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95"
+    }
+  ],
+  "pages": [
+    {
+      "width": 300,
+      "height": 190,
+      "style": {
+        "padding": 16
+      },
+      "children": [
+        {
+          "type": "text",
+          "id": "title",
+          "text": "Mixed report",
+          "style": {
+            "fontFamily": "Roboto",
+            "fontSize": 16,
+            "lineHeight": 1.25,
+            "marginBottom": 10
+          }
+        },
+        {
+          "type": "text",
+          "id": "introduction",
+          "text": "First report line\nSecond report line",
+          "style": {
+            "fontFamily": "Roboto",
+            "fontSize": 10,
+            "lineHeight": 1.2,
+            "marginBottom": 8
+          }
+        },
+        {
+          "type": "view",
+          "id": "detail-1",
+          "style": {
+            "height": 28,
+            "padding": 4,
+            "borderWidth": 1,
+            "flexDirection": "row",
+            "marginBottom": 3
+          },
+          "children": [
+            {
+              "type": "text",
+              "id": "label-1",
+              "text": "Item 1",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 100
+              }
+            },
+            {
+              "type": "text",
+              "id": "value-1",
+              "text": "Qty 2",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 80
+              }
+            }
+          ],
+          "wrap": false
+        },
+        {
+          "type": "view",
+          "id": "detail-2",
+          "style": {
+            "height": 28,
+            "padding": 4,
+            "borderWidth": 1,
+            "flexDirection": "row",
+            "marginBottom": 3
+          },
+          "children": [
+            {
+              "type": "text",
+              "id": "label-2",
+              "text": "Item 2",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 100
+              }
+            },
+            {
+              "type": "text",
+              "id": "value-2",
+              "text": "Qty 2",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 80
+              }
+            }
+          ],
+          "wrap": false
+        },
+        {
+          "type": "view",
+          "id": "detail-3",
+          "style": {
+            "height": 28,
+            "padding": 4,
+            "borderWidth": 1,
+            "flexDirection": "row",
+            "marginBottom": 3
+          },
+          "children": [
+            {
+              "type": "text",
+              "id": "label-3",
+              "text": "Item 3",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 100
+              }
+            },
+            {
+              "type": "text",
+              "id": "value-3",
+              "text": "Qty 2",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 80
+              }
+            }
+          ],
+          "wrap": false
+        },
+        {
+          "type": "view",
+          "id": "detail-4",
+          "style": {
+            "height": 28,
+            "padding": 4,
+            "borderWidth": 1,
+            "flexDirection": "row",
+            "marginBottom": 3
+          },
+          "children": [
+            {
+              "type": "text",
+              "id": "label-4",
+              "text": "Item 4",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 100
+              }
+            },
+            {
+              "type": "text",
+              "id": "value-4",
+              "text": "Qty 2",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 80
+              }
+            }
+          ],
+          "wrap": false
+        },
+        {
+          "type": "view",
+          "id": "detail-5",
+          "style": {
+            "height": 28,
+            "padding": 4,
+            "borderWidth": 1,
+            "flexDirection": "row",
+            "marginBottom": 3
+          },
+          "children": [
+            {
+              "type": "text",
+              "id": "label-5",
+              "text": "Item 5",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 100
+              }
+            },
+            {
+              "type": "text",
+              "id": "value-5",
+              "text": "Qty 2",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 80
+              }
+            }
+          ],
+          "wrap": false
+        },
+        {
+          "type": "view",
+          "id": "detail-6",
+          "style": {
+            "height": 28,
+            "padding": 4,
+            "borderWidth": 1,
+            "flexDirection": "row",
+            "marginBottom": 3
+          },
+          "children": [
+            {
+              "type": "text",
+              "id": "label-6",
+              "text": "Item 6",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 100
+              }
+            },
+            {
+              "type": "text",
+              "id": "value-6",
+              "text": "Qty 2",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 80
+              }
+            }
+          ],
+          "wrap": false
+        },
+        {
+          "type": "view",
+          "id": "detail-7",
+          "style": {
+            "height": 28,
+            "padding": 4,
+            "borderWidth": 1,
+            "flexDirection": "row",
+            "marginBottom": 3
+          },
+          "children": [
+            {
+              "type": "text",
+              "id": "label-7",
+              "text": "Item 7",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 100
+              }
+            },
+            {
+              "type": "text",
+              "id": "value-7",
+              "text": "Qty 2",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 80
+              }
+            }
+          ],
+          "wrap": false
+        },
+        {
+          "type": "view",
+          "id": "detail-8",
+          "style": {
+            "height": 28,
+            "padding": 4,
+            "borderWidth": 1,
+            "flexDirection": "row",
+            "marginBottom": 3
+          },
+          "children": [
+            {
+              "type": "text",
+              "id": "label-8",
+              "text": "Item 8",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 100
+              }
+            },
+            {
+              "type": "text",
+              "id": "value-8",
+              "text": "Qty 2",
+              "style": {
+                "fontFamily": "Roboto",
+                "fontSize": 10,
+                "lineHeight": 1.2,
+                "width": 80
+              }
+            }
+          ],
+          "wrap": false
+        }
+      ]
+    }
+  ]
+}

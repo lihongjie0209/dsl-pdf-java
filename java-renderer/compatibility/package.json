@@ -1,0 +1,13 @@
+{
+  "name": "react-pdf-java-compatibility",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "reference": "node reference.mjs",
+    "compare": "node compare.mjs"
+  },
+  "dependencies": {
+    "@react-pdf/renderer": "4.9.2",
+    "react": "18.3.1"
+  }
+}

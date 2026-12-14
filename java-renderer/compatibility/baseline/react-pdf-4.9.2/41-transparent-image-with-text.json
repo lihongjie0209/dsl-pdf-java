@@ -1,0 +1,38 @@
+{
+  "pages": [
+    {
+      "width": 280,
+      "height": 240,
+      "nodes": [
+        {
+          "id": "panel",
+          "type": "view",
+          "x": 16,
+          "y": 16,
+          "width": 248,
+          "height": 75
+        },
+        {
+          "id": "alpha",
+          "type": "image",
+          "x": 25,
+          "y": 25,
+          "width": 94.3009,
+          "height": 48
+        },
+        {
+          "id": "caption",
+          "type": "text",
+          "x": 127.3009,
+          "y": 25,
+          "width": 127.6991,
+          "height": 57,
+          "lines": [
+            "Transparent PNG",
+            "office affinity"
+          ]
+        }
+      ]
+    }
+  ]
+}

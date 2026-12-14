@@ -1,0 +1,102 @@
+{
+  "name": "47-mixed-report-explicit-pages",
+  "fonts": [
+    {
+      "family": "Roboto",
+      "path": "../../../fixtures/fonts/Roboto-Regular.ttf",
+      "weight": 400,
+      "italic": false,
+      "sha256": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95"
+    },
+    {
+      "family": "CJK",
+      "path": "../fonts/ReactPdfTestCJK-Regular.ttf",
+      "sha256": "9c75db15b66f547ca6ed4cf8177629c34593989bee1cdf7a684e990e35e6233d"
+    }
+  ],
+  "pages": [
+    {
+      "width": 280,
+      "height": 240,
+      "style": {
+        "padding": 16,
+        "fontFamily": "Roboto",
+        "fontSize": 12
+      },
+      "children": [
+        {
+          "type": "text",
+          "id": "title",
+          "text": "项目数量金额",
+          "style": {
+            "fontFamily": "CJK",
+            "fontSize": 18,
+            "lineHeight": 1.4,
+            "marginBottom": 8
+          }
+        },
+        {
+          "type": "view",
+          "id": "summary",
+          "children": [
+            {
+              "type": "text",
+              "id": "summary-text",
+              "text": "Java office\nAmount 100.00",
+              "style": {
+                "width": 130,
+                "lineHeight": 1.3
+              }
+            },
+            {
+              "type": "image",
+              "id": "summary-image",
+              "src": "assets/two-color.jpg",
+              "style": {
+                "width": 72,
+                "height": 36
+              }
+            }
+          ],
+          "style": {
+            "flexDirection": "row",
+            "gap": 10,
+            "padding": 8,
+            "backgroundColor": "#EEEEFF"
+          }
+        },
+        {
+          "type": "text",
+          "id": "body",
+          "text": "中文排版测试\n自动分页字体回退",
+          "style": {
+            "fontFamily": "CJK",
+            "lineHeight": 1.3,
+            "marginTop": 8
+          }
+        }
+      ]
+    },
+    {
+      "width": 220,
+      "height": 160,
+      "style": {
+        "padding": 16,
+        "fontFamily": "Roboto",
+        "fontSize": 12
+      },
+      "children": [
+        {
+          "type": "text",
+          "id": "end",
+          "text": "内容结束 Java",
+          "style": {
+            "fontFamily": "CJK",
+            "fontSize": 14,
+            "lineHeight": 1.5
+          }
+        }
+      ]
+    }
+  ]
+}

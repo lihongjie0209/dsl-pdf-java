@@ -1,0 +1,24 @@
+{
+  "pages": [
+    {
+      "width": 280,
+      "height": 240,
+      "nodes": [
+        {
+          "id": "crlf",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 248,
+          "height": 100.8,
+          "lines": [
+            "One",
+            "",
+            "Two",
+            "Three"
+          ]
+        }
+      ]
+    }
+  ]
+}

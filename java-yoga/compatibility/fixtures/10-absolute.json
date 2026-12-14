@@ -1,0 +1,29 @@
+{
+  "name": "10-absolute",
+  "width": 300,
+  "height": 200,
+  "root": {
+    "id": "root",
+    "style": {
+      "padding": 10
+    },
+    "children": [
+      {
+        "id": "flow",
+        "style": {
+          "height": 40
+        }
+      },
+      {
+        "id": "absolute",
+        "style": {
+          "positionType": "absolute",
+          "positionRight": 12,
+          "positionBottom": 15,
+          "width": 50,
+          "height": 30
+        }
+      }
+    ]
+  }
+}

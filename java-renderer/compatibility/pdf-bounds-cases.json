@@ -1,0 +1,22 @@
+[
+  "06-text-lines",
+  "09-ligatures",
+  "11-cjk-pagination",
+  "30-inherited-font-metrics",
+  "31-inherited-explicit-line-height",
+  "32-real-bold-italic-faces",
+  "33-center-right-hard-lines",
+  "34-kerning-ligatures-in-row",
+  "35-mixed-cjk-hard-lines",
+  "36-cjk-punctuation-wrap",
+  "37-combining-clusters-hard-lines",
+  "38-whitespace-hard-lines",
+  "39-crlf-empty-terminal-lines",
+  "41-transparent-image-with-text",
+  "42-jpeg-natural-aspect",
+  "43-images-and-paragraph-pages",
+  "44-different-font-faces-per-page",
+  "45-many-short-paragraphs",
+  "46-text-min-max-constraints",
+  "47-mixed-report-explicit-pages"
+]

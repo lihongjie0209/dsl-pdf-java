@@ -1,0 +1,120 @@
+{
+  "pages": [
+    {
+      "width": 220,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "outer",
+          "type": "view",
+          "x": 10,
+          "y": 10,
+          "width": 200,
+          "height": 100
+        },
+        {
+          "id": "inner",
+          "type": "view",
+          "x": 15,
+          "y": 15,
+          "width": 190,
+          "height": 95
+        },
+        {
+          "id": "lines",
+          "type": "text",
+          "x": 20,
+          "y": 20,
+          "width": 180,
+          "height": 84,
+          "lines": [
+            "Nested line 1",
+            "Nested line 2",
+            "Nested line 3",
+            "Nested line 4",
+            "Nested line 5",
+            "Nested line 6",
+            "Nested line 7"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 220,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "outer",
+          "type": "view",
+          "x": 10,
+          "y": 10,
+          "width": 200,
+          "height": 100
+        },
+        {
+          "id": "inner",
+          "type": "view",
+          "x": 15,
+          "y": 10,
+          "width": 190,
+          "height": 100
+        },
+        {
+          "id": "lines",
+          "type": "text",
+          "x": 20,
+          "y": 10,
+          "width": 180,
+          "height": 96,
+          "lines": [
+            "Nested line 8",
+            "Nested line 9",
+            "Nested line 10",
+            "Nested line 11",
+            "Nested line 12",
+            "Nested line 13",
+            "Nested line 14",
+            "Nested line 15"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 220,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "outer",
+          "type": "view",
+          "x": 10,
+          "y": 10,
+          "width": 200,
+          "height": 70
+        },
+        {
+          "id": "inner",
+          "type": "view",
+          "x": 15,
+          "y": 10,
+          "width": 190,
+          "height": 65
+        },
+        {
+          "id": "lines",
+          "type": "text",
+          "x": 20,
+          "y": 10,
+          "width": 180,
+          "height": 60,
+          "lines": [
+            "Nested line 16",
+            "Nested line 17",
+            "Nested line 18",
+            "Nested line 19",
+            "Nested line 20"
+          ]
+        }
+      ]
+    }
+  ]
+}

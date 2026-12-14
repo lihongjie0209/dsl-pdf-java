@@ -1,0 +1,39 @@
+{
+  "name": "07-box-edges",
+  "width": 300,
+  "height": 200,
+  "root": {
+    "id": "root",
+    "style": {
+      "padding": 12,
+      "border": 2
+    },
+    "children": [
+      {
+        "id": "a",
+        "style": {
+          "height": 40,
+          "marginTop": 3,
+          "marginLeft": 7,
+          "paddingLeft": 5,
+          "border": 1
+        },
+        "children": [
+          {
+            "id": "inside",
+            "style": {
+              "height": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "style": {
+          "height": 30,
+          "marginBottom": 4
+        }
+      }
+    ]
+  }
+}

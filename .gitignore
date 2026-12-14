@@ -1,0 +1,10 @@
+.gradle/
+**/build/
+**/target/
+**/node_modules/
+**/output/
+__pycache__/
+*.pyc
+*.log
+.idea/
+.DS_Store

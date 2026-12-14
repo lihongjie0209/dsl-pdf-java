@@ -1,0 +1,153 @@
+name: Java and precompiled native verification
+'on':
+  pull_request:
+    paths:
+    - java-yoga/**
+    - java-infra/**
+    - java-renderer/**
+    - native/**
+    - gradle/**
+    - gradlew*
+    - '*.gradle.kts'
+    - gradle.properties
+    - .github/workflows/java-*.yml
+    - fixtures/**
+  push:
+    paths:
+    - java-yoga/**
+    - java-infra/**
+    - java-renderer/**
+    - native/**
+    - gradle/**
+    - gradlew*
+    - '*.gradle.kts'
+    - gradle.properties
+    - .github/workflows/java-*.yml
+    - fixtures/**
+  workflow_dispatch: null
+permissions:
+  contents: read
+jobs:
+  native-platforms:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+        - runner: ubuntu-24.04
+          classifier: linux-x64
+        - runner: ubuntu-24.04-arm
+          classifier: linux-arm64
+        - runner: windows-2025
+          classifier: windows-x64
+        - runner: macos-15-intel
+          classifier: macos-x64
+        - runner: macos-15
+          classifier: macos-arm64
+    runs-on: ${{ matrix.runner }}
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-java@v4
+      with:
+        distribution: temurin
+        java-version: '25'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: gradle/actions/setup-gradle@v4
+    - name: Build CentOS 7 / glibc 2.17 native bundle
+      if: matrix.classifier == 'linux-x64'
+      run: python3 native/centos7/build.py --output build/native/linux-x64
+    - name: Build Linux ARM64 baseline in manylinux 2.28
+      if: matrix.classifier == 'linux-arm64'
+      shell: bash
+      run: |-
+        image=quay.io/pypa/manylinux_2_28_aarch64
+        docker pull "$image"
+        docker run --rm -v "$PWD:/workspace" -w /workspace "$image" /bin/bash -lc '
+          export PATH=/opt/python/cp312-cp312/bin:$PATH
+          python -m pip install cmake==3.31.6
+          python native/build_native.py --output /workspace/build/native/linux-arm64 --platform linux-arm64 --max-glibc 2.28
+        '
+        docker image inspect --format='{{json .RepoDigests}}' "$image" > build/native/linux-arm64/container-digest.txt
+    - name: Test and package host libraries
+      if: runner.os == 'Linux'
+      run: ./gradlew --no-daemon -Pnative.skipBuild=true -Pnative.classifier=${{ matrix.classifier }} check nativeJar :renderer-java:packagedSmoke
+    - name: Run packaged PDF in offline CentOS 7
+      if: matrix.classifier == 'linux-x64'
+      shell: bash
+      run: |-
+        docker pull quay.io/centos/centos:7
+        ./gradlew --no-daemon -Pnative.skipBuild=true :renderer-java:writeRuntimeClasspath
+        python3 native/centos7/runtime-verify.py \
+          --jdk "$JAVA_HOME" \
+          --app-jar java-renderer/build/libs/renderer-java-0.1.0-SNAPSHOT.jar \
+          --runtime-classpath-file java-renderer/build/runtime-classpath.txt \
+          --native-jar build/libs/dsl-pdf-java-0.1.0-SNAPSHOT-natives-linux-x64.jar \
+          --repository "$PWD" \
+          --output build/centos7-runtime-proof
+    - name: Test and package macOS libraries
+      if: runner.os == 'macOS'
+      run: ./gradlew --no-daemon -Pnative.classifier=${{ matrix.classifier }} check nativeJar :renderer-java:packagedSmoke
+    - name: Test and package Windows libraries
+      if: runner.os == 'Windows'
+      run: .\gradlew.bat --no-daemon -Pnative.classifier=${{ matrix.classifier }} check nativeJar :renderer-java:packagedSmoke
+    - uses: actions/upload-artifact@v4
+      if: success()
+      with:
+        name: dsl-pdf-java-${{ matrix.classifier }}
+        path: |-
+          build/libs/*natives*.jar
+          java-yoga/build/libs/*.jar
+          java-infra/**/build/libs/*.jar
+          java-renderer/build/libs/*.jar
+          build/native/${{ matrix.classifier }}/manifest.*
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: tests-${{ matrix.classifier }}
+        path: |-
+          **/build/test-results/
+          **/build/reports/tests/
+          build/centos7-runtime-proof/
+    timeout-minutes: 45
+  original-compatibility:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        java:
+        - '22'
+        - '25'
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-java@v4
+      with:
+        distribution: temurin
+        java-version: ${{ matrix.java }}
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+    - uses: gradle/actions/setup-gradle@v4
+    - name: Independent PDF tools
+      run: sudo apt-get update && sudo apt-get install -y cmake g++ poppler-utils
+    - name: Foundation comparison
+      run: bash java-infra/scripts/verify-capabilities.sh
+    - name: Complex document comparison
+      run: bash java-renderer/scripts/verify-parity.sh
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: comparison-java-${{ matrix.java }}
+        path: |-
+          java-yoga/compatibility/output/
+          java-infra/compatibility/output/
+          java-renderer/compatibility/output/
+          **/build/test-results/
+          **/build/reports/tests/
+    timeout-minutes: 45
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true

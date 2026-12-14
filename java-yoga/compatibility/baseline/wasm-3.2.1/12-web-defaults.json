@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {
+      "id": "root",
+      "left": 0,
+      "top": 0,
+      "width": 300,
+      "height": 200
+    },
+    {
+      "id": "a",
+      "left": 0,
+      "top": 0,
+      "width": 150,
+      "height": 40
+    },
+    {
+      "id": "b",
+      "left": 150,
+      "top": 0,
+      "width": 150,
+      "height": 50
+    }
+  ]
+}

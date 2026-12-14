@@ -1,0 +1,58 @@
+{
+  "pages": [
+    {
+      "width": 220,
+      "height": 160,
+      "nodes": [
+        {
+          "id": "first-photo",
+          "type": "image",
+          "x": 16,
+          "y": 16,
+          "width": 120,
+          "height": 60
+        },
+        {
+          "id": "body",
+          "type": "text",
+          "x": 16,
+          "y": 82,
+          "width": 188,
+          "height": 54,
+          "lines": [
+            "Line 1",
+            "Line 2",
+            "Line 3"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 220,
+      "height": 160,
+      "nodes": [
+        {
+          "id": "body",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 188,
+          "height": 54,
+          "lines": [
+            "Line 4",
+            "Line 5",
+            "Line 6"
+          ]
+        },
+        {
+          "id": "last-photo",
+          "type": "image",
+          "x": 16,
+          "y": 76,
+          "width": 120,
+          "height": 60
+        }
+      ]
+    }
+  ]
+}

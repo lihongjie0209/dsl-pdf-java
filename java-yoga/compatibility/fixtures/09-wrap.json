@@ -1,0 +1,51 @@
+{
+  "name": "09-wrap",
+  "width": 300,
+  "height": 200,
+  "root": {
+    "id": "root",
+    "style": {
+      "flexDirection": "row",
+      "flexWrap": "wrap",
+      "gap": 10,
+      "alignContent": "space-between"
+    },
+    "children": [
+      {
+        "id": "0",
+        "style": {
+          "width": 100,
+          "height": 30
+        }
+      },
+      {
+        "id": "1",
+        "style": {
+          "width": 100,
+          "height": 30
+        }
+      },
+      {
+        "id": "2",
+        "style": {
+          "width": 100,
+          "height": 30
+        }
+      },
+      {
+        "id": "3",
+        "style": {
+          "width": 100,
+          "height": 30
+        }
+      },
+      {
+        "id": "4",
+        "style": {
+          "width": 100,
+          "height": 30
+        }
+      }
+    ]
+  }
+}

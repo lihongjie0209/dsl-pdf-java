@@ -1,0 +1,57 @@
+{
+  "name": "41-transparent-image-with-text",
+  "fonts": [
+    {
+      "family": "Roboto",
+      "path": "../../../fixtures/fonts/Roboto-Regular.ttf",
+      "weight": 400,
+      "italic": false,
+      "sha256": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95"
+    }
+  ],
+  "pages": [
+    {
+      "width": 280,
+      "height": 240,
+      "style": {
+        "padding": 16,
+        "fontFamily": "Roboto",
+        "fontSize": 12
+      },
+      "children": [
+        {
+          "type": "view",
+          "id": "panel",
+          "children": [
+            {
+              "type": "image",
+              "id": "alpha",
+              "src": "assets/alpha-checker.png",
+              "style": {
+                "width": 96,
+                "height": 48
+              }
+            },
+            {
+              "type": "text",
+              "id": "caption",
+              "text": "Transparent PNG\noffice affinity",
+              "style": {
+                "width": 130,
+                "lineHeight": 1.3
+              }
+            }
+          ],
+          "style": {
+            "flexDirection": "row",
+            "gap": 8,
+            "padding": 8,
+            "borderWidth": 1,
+            "backgroundColor": "#DDEEDD",
+            "height": 75
+          }
+        }
+      ]
+    }
+  ]
+}

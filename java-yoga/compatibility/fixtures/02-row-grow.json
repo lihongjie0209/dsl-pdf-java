@@ -1,0 +1,29 @@
+{
+  "name": "02-row-grow",
+  "width": 300,
+  "height": 200,
+  "root": {
+    "id": "root",
+    "style": {
+      "flexDirection": "row",
+      "padding": 10,
+      "gap": 8
+    },
+    "children": [
+      {
+        "id": "a",
+        "style": {
+          "flexBasis": 40,
+          "flexGrow": 1
+        }
+      },
+      {
+        "id": "b",
+        "style": {
+          "flexBasis": 60,
+          "flexGrow": 2
+        }
+      }
+    ]
+  }
+}

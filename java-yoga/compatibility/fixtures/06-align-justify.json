@@ -1,0 +1,38 @@
+{
+  "name": "06-align-justify",
+  "width": 300,
+  "height": 200,
+  "root": {
+    "id": "root",
+    "style": {
+      "flexDirection": "row",
+      "justifyContent": "space-between",
+      "alignItems": "center",
+      "padding": 10
+    },
+    "children": [
+      {
+        "id": "a",
+        "style": {
+          "width": 40,
+          "height": 20
+        }
+      },
+      {
+        "id": "b",
+        "style": {
+          "width": 60,
+          "height": 40
+        }
+      },
+      {
+        "id": "c",
+        "style": {
+          "width": 30,
+          "height": 50,
+          "alignSelf": "flex-end"
+        }
+      }
+    ]
+  }
+}

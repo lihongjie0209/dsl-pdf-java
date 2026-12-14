@@ -1,0 +1,87 @@
+{
+  "name": "26-mixed-input-page-sizes",
+  "fonts": [
+    {
+      "family": "Roboto",
+      "path": "../../../fixtures/fonts/Roboto-Regular.ttf",
+      "sha256": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95"
+    }
+  ],
+  "pages": [
+    {
+      "width": 200,
+      "height": 150,
+      "style": {
+        "padding": 20
+      },
+      "children": [
+        {
+          "type": "text",
+          "id": "page-one",
+          "text": "Page one",
+          "style": {
+            "fontFamily": "Roboto",
+            "fontSize": 10,
+            "lineHeight": 1.4
+          }
+        }
+      ]
+    },
+    {
+      "width": 300,
+      "height": 160,
+      "style": {
+        "padding": 10
+      },
+      "children": [
+        {
+          "type": "view",
+          "id": "landscape-row",
+          "style": {
+            "height": 60,
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "alignItems": "flex-end"
+          },
+          "children": [
+            {
+              "type": "view",
+              "id": "landscape-left",
+              "style": {
+                "width": 70,
+                "height": 30
+              }
+            },
+            {
+              "type": "view",
+              "id": "landscape-right",
+              "style": {
+                "width": 50,
+                "height": 20
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 200,
+      "height": 120,
+      "style": {
+        "padding": 20
+      },
+      "children": [
+        {
+          "type": "text",
+          "id": "last-lines",
+          "text": "Last 1\nLast 2\nLast 3\nLast 4\nLast 5\nLast 6\nLast 7",
+          "style": {
+            "fontFamily": "Roboto",
+            "fontSize": 10,
+            "lineHeight": 1
+          }
+        }
+      ]
+    }
+  ]
+}

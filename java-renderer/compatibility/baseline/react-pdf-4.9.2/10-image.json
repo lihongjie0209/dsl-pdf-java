@@ -1,0 +1,26 @@
+{
+  "pages": [
+    {
+      "width": 200,
+      "height": 180,
+      "nodes": [
+        {
+          "id": "photo",
+          "type": "image",
+          "x": 10,
+          "y": 10,
+          "width": 80,
+          "height": 40
+        },
+        {
+          "id": "after-image",
+          "type": "view",
+          "x": 10,
+          "y": 55,
+          "width": 180,
+          "height": 20
+        }
+      ]
+    }
+  ]
+}

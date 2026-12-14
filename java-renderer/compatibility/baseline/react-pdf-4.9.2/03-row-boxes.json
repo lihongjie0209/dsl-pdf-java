@@ -1,0 +1,34 @@
+{
+  "pages": [
+    {
+      "width": 240,
+      "height": 180,
+      "nodes": [
+        {
+          "id": "row",
+          "type": "view",
+          "x": 10,
+          "y": 10,
+          "width": 220,
+          "height": 60
+        },
+        {
+          "id": "left",
+          "type": "view",
+          "x": 15,
+          "y": 30,
+          "width": 40,
+          "height": 20
+        },
+        {
+          "id": "right",
+          "type": "view",
+          "x": 165,
+          "y": 25,
+          "width": 60,
+          "height": 30
+        }
+      ]
+    }
+  ]
+}

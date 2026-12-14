@@ -1,0 +1,43 @@
+{
+  "pages": [
+    {
+      "width": 280,
+      "height": 240,
+      "nodes": [
+        {
+          "id": "bold",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 248,
+          "height": 14.0625,
+          "lines": [
+            "office AVATAR Bold"
+          ]
+        },
+        {
+          "id": "italic",
+          "type": "text",
+          "x": 16,
+          "y": 36.0625,
+          "width": 248,
+          "height": 14.0625,
+          "lines": [
+            "office AVATAR Italic"
+          ]
+        },
+        {
+          "id": "bold-italic",
+          "type": "text",
+          "x": 16,
+          "y": 56.125,
+          "width": 248,
+          "height": 14.0625,
+          "lines": [
+            "Bold italic affinity"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "pages": [
+    {
+      "width": 180,
+      "height": 240,
+      "nodes": [
+        {
+          "id": "words",
+          "type": "text",
+          "x": 20,
+          "y": 20,
+          "width": 140,
+          "height": 48,
+          "lines": [
+            "The quick brown fox jumps ",
+            "over the lazy dog. The ",
+            "quick brown fox jumps ",
+            "over the lazy dog."
+          ]
+        }
+      ]
+    }
+  ]
+}

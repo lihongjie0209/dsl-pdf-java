@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "yoga": {
+    "version": "3.2.1",
+    "repository": "https://github.com/facebook/yoga",
+    "commit": "042f5013152eb81c1552dec945b88f7b95ca350f",
+    "revision": "042f5013152eb81c1552dec945b88f7b95ca350f",
+    "archive": "https://codeload.github.com/facebook/yoga/tar.gz/042f5013152eb81c1552dec945b88f7b95ca350f",
+    "sha256": "4742f41722a16f181e3da37abf943390db1e928f00f26402cb154662ae7f110f",
+    "license": "LICENSE"
+  },
+  "harfbuzz": {
+    "version": "8.3.0",
+    "repository": "https://github.com/harfbuzz/harfbuzz",
+    "commit": "894a1f72ee93a1fd8dc1d9218cb3fd8f048be29a",
+    "revision": "ebd2d503267609af267a2f05d1cbc6df81fbea87",
+    "archive": "https://codeload.github.com/harfbuzz/harfbuzz/tar.gz/ebd2d503267609af267a2f05d1cbc6df81fbea87",
+    "sha256": "db393c90d41cc06530906ef2d0fa253c3922d14b3d343ddce104dc83841291b9",
+    "license": "COPYING"
+  }
+}

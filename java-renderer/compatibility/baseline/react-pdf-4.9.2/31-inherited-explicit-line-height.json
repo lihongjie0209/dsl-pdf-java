@@ -1,0 +1,51 @@
+{
+  "pages": [
+    {
+      "width": 280,
+      "height": 240,
+      "nodes": [
+        {
+          "id": "rhythm",
+          "type": "view",
+          "x": 16,
+          "y": 16,
+          "width": 248,
+          "height": 62
+        },
+        {
+          "id": "base",
+          "type": "text",
+          "x": 16,
+          "y": 16,
+          "width": 248,
+          "height": 18,
+          "lines": [
+            "Base rhythm"
+          ]
+        },
+        {
+          "id": "larger",
+          "type": "text",
+          "x": 16,
+          "y": 38,
+          "width": 248,
+          "height": 18,
+          "lines": [
+            "Large rhythm"
+          ]
+        },
+        {
+          "id": "end",
+          "type": "text",
+          "x": 16,
+          "y": 60,
+          "width": 248,
+          "height": 18,
+          "lines": [
+            "End rhythm"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pages": [
+    {
+      "width": 240,
+      "height": 180,
+      "nodes": [
+        {
+          "id": "ligatures",
+          "type": "text",
+          "x": 20,
+          "y": 20,
+          "width": 200,
+          "height": 12,
+          "lines": [
+            "office affinity AVATAR"
+          ]
+        }
+      ]
+    }
+  ]
+}

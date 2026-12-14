@@ -1,0 +1,32 @@
+{
+  "name": "36-cjk-punctuation-wrap",
+  "fonts": [
+    {
+      "family": "CJK",
+      "path": "../fonts/ReactPdfTestCJK-Regular.ttf",
+      "sha256": "9c75db15b66f547ca6ed4cf8177629c34593989bee1cdf7a684e990e35e6233d"
+    }
+  ],
+  "pages": [
+    {
+      "width": 150,
+      "height": 220,
+      "style": {
+        "padding": 16,
+        "fontFamily": "Roboto",
+        "fontSize": 12
+      },
+      "children": [
+        {
+          "type": "text",
+          "id": "punctuation",
+          "text": "中文排版测试，采购合同。项目数量（单价），金额合计！中文排版测试，采购合同。",
+          "style": {
+            "fontFamily": "CJK",
+            "lineHeight": 1.3
+          }
+        }
+      ]
+    }
+  ]
+}

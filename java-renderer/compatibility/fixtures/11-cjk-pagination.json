@@ -1,0 +1,31 @@
+{
+  "name": "11-cjk-pagination",
+  "fonts": [
+    {
+      "family": "CJK",
+      "path": "../fonts/ReactPdfTestCJK-Regular.ttf",
+      "sha256": "9c75db15b66f547ca6ed4cf8177629c34593989bee1cdf7a684e990e35e6233d"
+    }
+  ],
+  "pages": [
+    {
+      "width": 112,
+      "height": 112,
+      "style": {
+        "padding": 20
+      },
+      "children": [
+        {
+          "type": "text",
+          "id": "cjk",
+          "text": "中文排版测试中文排版测试中文排版测试中文排版测试中文排版测试中文排版测试中文排版测试中文排版测试中文排版测试中文排版测试中文排版测试中文排版测试",
+          "style": {
+            "fontFamily": "CJK",
+            "fontSize": 12,
+            "lineHeight": 1
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "28-flex-basis-constrained-grow",
+  "fonts": [
+    {
+      "family": "Roboto",
+      "path": "../../../fixtures/fonts/Roboto-Regular.ttf",
+      "sha256": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95"
+    }
+  ],
+  "pages": [
+    {
+      "width": 320,
+      "height": 200,
+      "style": {
+        "padding": 10
+      },
+      "children": [
+        {
+          "type": "view",
+          "id": "row",
+          "style": {
+            "height": 60,
+            "flexDirection": "row",
+            "padding": 6,
+            "gap": 8,
+            "alignItems": "center"
+          },
+          "children": [
+            {
+              "type": "view",
+              "id": "basis-a",
+              "style": {
+                "flexBasis": 30,
+                "flexGrow": 1,
+                "maxWidth": 70,
+                "height": 20
+              }
+            },
+            {
+              "type": "view",
+              "id": "basis-b",
+              "style": {
+                "flexBasis": 30,
+                "flexGrow": 2,
+                "minWidth": 70,
+                "height": 30
+              }
+            },
+            {
+              "type": "view",
+              "id": "basis-c",
+              "style": {
+                "flexBasis": 20,
+                "flexGrow": 1,
+                "height": 40
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
