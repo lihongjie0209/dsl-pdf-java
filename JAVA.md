@@ -79,7 +79,7 @@ ARM64 当前使用 manylinux 2.28，不能沿用 x64 的 CentOS 7 结论。
 以每份包的 `manifest.json` 实际运行库
 审计为准，不能仅凭 classifier 宣称适合所有 Linux 发行版。
 
-CI 上传每个平台的预编译 native JAR、Java JAR、许可和测试证据；本仓库独立维护，不关联上游 Git 历史；当前未发布 Release。
+CI 上传每个平台的预编译 native JAR、Java JAR、许可和测试证据；本仓库独立维护，不关联上游 Git 历史；[v0.1.0 Release](https://github.com/lihongjie0209/dsl-pdf-java/releases/tag/v0.1.0) 已公开。
 
 ## CentOS 7 验证
 
