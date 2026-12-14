@@ -19,7 +19,7 @@ if (!JavaVersion.current().isCompatibleWith(JavaVersion.VERSION_22)) {
     throw GradleException("JDK 22+ is required for the final FFM API. Set JAVA_HOME to a supported JDK; no preview flag is needed.")
 }
 
-val releaseVersion = providers.gradleProperty("releaseVersion").orElse("0.1.0-SNAPSHOT").get()
+val releaseVersion = providers.gradleProperty("releaseVersion").orElse("0.1.0").get()
 val hostOs = System.getProperty("os.name").lowercase(Locale.ROOT)
 val hostArch = System.getProperty("os.arch").lowercase(Locale.ROOT)
 val hostClassifier = when {
@@ -116,6 +116,9 @@ allprojects {
     group = "cn.lihongjie"
     version = releaseVersion
     repositories { mavenCentral() }
+    tasks.withType<Jar>().configureEach {
+        from(rootProject.file("LICENSE")) { into("META-INF"); rename { "LICENSE.txt" } }
+    }
     tasks.withType<AbstractArchiveTask>().configureEach {
         isPreserveFileTimestamps = false
         isReproducibleFileOrder = true
@@ -128,6 +131,7 @@ subprojects {
         sourceCompatibility = JavaVersion.VERSION_22
         targetCompatibility = JavaVersion.VERSION_22
         withSourcesJar()
+        withJavadocJar()
     }
     tasks.withType<JavaCompile>().configureEach { options.release.set(22); options.encoding = "UTF-8" }
     dependencies {
@@ -165,7 +169,39 @@ subprojects {
         doLast { destination.get().asFile.writeText(sourceSetsFor(project).getByName("test").runtimeClasspath.asPath + File.pathSeparator + nativeResources.get().asFile.absolutePath) }
     }
     extensions.configure<PublishingExtension> {
-        publications { create<MavenPublication>("java") { from(components["java"]) } }
+        if (project.name != "foundation-compatibility") {
+            publications {
+                create<MavenPublication>("java") {
+                    from(components["java"])
+                    artifactId = if (project.name == "renderer-java") "dsl-pdf-java" else "dsl-pdf-java-${project.name.removeSuffix("-java")}"
+                    if (project.name == "renderer-java") artifact(nativeJar)
+                    pom {
+                        name.set(artifactId)
+                        description.set("Java DSL PDF rendering: ${project.name} module")
+                        url.set("https://github.com/lihongjie0209/dsl-pdf-java")
+                        licenses { license { name.set("MIT License"); url.set("https://opensource.org/license/mit"); distribution.set("repo") } }
+                        developers { developer { id.set("lihongjie0209"); name.set("lihongjie"); email.set("lihongjie0209@gmail.com"); url.set("https://github.com/lihongjie0209") } }
+                        scm {
+                            url.set("https://github.com/lihongjie0209/dsl-pdf-java")
+                            connection.set("scm:git:https://github.com/lihongjie0209/dsl-pdf-java.git")
+                            developerConnection.set("scm:git:ssh://git@github.com/lihongjie0209/dsl-pdf-java.git")
+                        }
+                    }
+                }
+            }
+        }
+        repositories {
+            maven {
+                name = "release"
+                url = uri(providers.environmentVariable("MAVEN_REPOSITORY_URL").orElse(rootProject.layout.buildDirectory.dir("maven-repository").get().asFile.toURI().toString()).get())
+                if (providers.environmentVariable("MAVEN_REPOSITORY_USERNAME").isPresent) {
+                    credentials {
+                        username = providers.environmentVariable("MAVEN_REPOSITORY_USERNAME").get()
+                        password = providers.environmentVariable("MAVEN_REPOSITORY_PASSWORD").get()
+                    }
+                }
+            }
+        }
     }
 }
 fun sourceSetsFor(project: Project): SourceSetContainer = project.extensions.getByType(SourceSetContainer::class.java)
@@ -241,4 +277,13 @@ tasks.named<Wrapper>("wrapper") {
     gradleVersion = "9.2.1"
     distributionType = Wrapper.DistributionType.BIN
     distributionSha256Sum = "72f44c9f8ebcb1af43838f45ee5c4aa9c5444898b3468ab3f4af7b6076c5bc3f"
+}
+
+tasks.register("prepareMavenPublication") {
+    group = "publishing"
+    description = "Build release JARs, sources, Javadoc, POMs and Gradle module metadata."
+    dependsOn(tasks.named("assemble"))
+    dependsOn(subprojects.filter { it.name != "foundation-compatibility" }.flatMap {
+        listOf("${it.path}:generatePomFileForJavaPublication", "${it.path}:generateMetadataFileForJavaPublication")
+    })
 }

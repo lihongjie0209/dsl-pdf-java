@@ -106,7 +106,7 @@ python3 native/centos7/runtime-verify.py \
 ./gradlew :renderer-java:jar :renderer-java:writeRuntimeClasspath
 python3 native/centos7/runtime-verify.py \
   --jdk /path/to/temurin-25 \
-  --app-jar java-renderer/build/libs/renderer-java-0.1.0-SNAPSHOT.jar \
+  --app-jar java-renderer/build/libs/renderer-java-0.1.0.jar \
   --runtime-classpath-file java-renderer/build/runtime-classpath.txt \
   --native-jar /path/to/verified-centos7-natives-linux-x64.jar \
   --repository "$PWD" \

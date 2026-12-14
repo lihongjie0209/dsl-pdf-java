@@ -38,7 +38,7 @@ C/C++20 编译器；普通应用消费预编译 JAR 时不需要这些工具。
 ```kotlin
 // 同一 Gradle 多模块工程内：
 implementation(project(":renderer-java"))
-runtimeOnly(files(rootProject.file("build/libs/dsl-pdf-java-0.1.0-SNAPSHOT-natives-linux-x64.jar")))
+runtimeOnly(files(rootProject.file("build/libs/dsl-pdf-java-0.1.0-natives-linux-x64.jar")))
 ```
 
 原生资源位于 `META-INF/native/<platform>/`，包含版本/校验清单、动态库和许可。
