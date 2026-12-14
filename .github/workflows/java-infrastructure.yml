@@ -89,9 +89,12 @@ jobs:
     - name: Test and package macOS libraries
       if: runner.os == 'macOS'
       run: ./gradlew --no-daemon -Pnative.classifier=${{ matrix.classifier }} check nativeJar :renderer-java:packagedSmoke
+    - name: Build Windows native libraries
+      if: runner.os == 'Windows'
+      run: python native/build_native.py --output build/native/windows-x64 --platform windows-x64
     - name: Test and package Windows libraries
       if: runner.os == 'Windows'
-      run: .\gradlew.bat --no-daemon "-Pnative.classifier=${{ matrix.classifier }}" check nativeJar :renderer-java:packagedSmoke
+      run: .\gradlew.bat --no-daemon "-Pnative.skipBuild=true" "-Pnative.classifier=${{ matrix.classifier }}" check nativeJar :renderer-java:packagedSmoke
     - uses: actions/upload-artifact@v4
       if: success()
       with:

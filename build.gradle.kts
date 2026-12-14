@@ -72,15 +72,22 @@ val buildNative = tasks.register("buildNative") {
     inputs.property("classifier", nativeClassifier)
     inputs.property("skipBuild", skipNativeBuild)
     inputs.files(fileTree("native") { include("**/*.py", "**/*.json", "**/*.properties", "**/CMakeLists.txt", "**/*.cmake") })
-    outputs.dir(nativeOutput)
+    // This directory may be supplied by an earlier CI/container step. It is not
+    // a Gradle-owned output: stale-output cleanup must never delete that input.
+    // The native builder maintains its own verified source/compiler cache.
     doLast {
         val output = nativeOutput.get().asFile
         if (!skipNativeBuild.get()) {
             require(nativeClassifier == hostClassifier) { "Native source builds must run on their target host. Use CI for $nativeClassifier or supply a precompiled bundle." }
-            providers.exec {
+            val execution = providers.exec {
                 workingDir(rootDir)
                 commandLine(python.get(), "native/build_native.py", "--output", output.absolutePath, "--platform", nativeClassifier)
-            }.result.get().assertNormalExitValue()
+                isIgnoreExitValue = true
+            }
+            val result = execution.result.get()
+            print(execution.standardOutput.asText.get())
+            System.err.print(execution.standardError.asText.get())
+            result.assertNormalExitValue()
         }
         verifyNativeBundle(output)
     }
