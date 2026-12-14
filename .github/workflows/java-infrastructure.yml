@@ -136,7 +136,12 @@ jobs:
         node-version: '22'
     - uses: gradle/actions/setup-gradle@v4
     - name: Independent PDF tools
-      run: sudo apt-get update && sudo apt-get install -y cmake g++ poppler-utils
+      run: |-
+        mkdir -p "$RUNNER_TEMP/dsl-pdf-apt"
+        cp /etc/apt/sources.list.d/ubuntu.sources "$RUNNER_TEMP/dsl-pdf-apt/"
+        apt_options=(-o Dir::Etc::sourcelist=/dev/null -o "Dir::Etc::sourceparts=$RUNNER_TEMP/dsl-pdf-apt" -o Acquire::Retries=3)
+        sudo apt-get "${apt_options[@]}" update
+        sudo apt-get "${apt_options[@]}" install -y cmake g++ poppler-utils
     - name: Foundation comparison
       run: bash java-infra/scripts/verify-capabilities.sh
     - name: Complex document comparison

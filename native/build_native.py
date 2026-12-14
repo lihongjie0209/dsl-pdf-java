@@ -238,15 +238,16 @@ def build(args):
     tools['cmake']={'path':str(Path(shutil.which('cmake')).resolve()),'version':subprocess.check_output(['cmake','--version'],text=True).splitlines()[0]}
     state={'platform':classifier,'generator':args.generator,'environment':environment,'tools':tools,
         'sourceHashes':{key:pins[key]['sha256'] for key in EXPECTED},
-        'cmakeSource':sha256(Path(__file__).with_name('CMakeLists.txt'))}
+        'cmakeSource':sha256(Path(__file__).with_name('CMakeLists.txt')),
+        'buildScript':sha256(Path(__file__))}
     state_file=build_dir/'.native-build-state.json'
     if build_dir.exists() and (not state_file.exists() or json.loads(state_file.read_text())!=state):
         print('Native toolchain/configuration changed; refreshing CMake cache',flush=True)
         shutil.rmtree(build_dir)
 
     command = ['cmake', '-S', Path(__file__).parent, '-B', build_dir,
-               f'-DYOGA_SOURCE_DIR={sources["yoga"]}', f'-DHARFBUZZ_SOURCE_DIR={sources["harfbuzz"]}',
-               f'-DNATIVE_OUTPUT_DIR={output}', '-DCMAKE_BUILD_TYPE=Release', '-DBUILD_TESTING=ON']
+               f'-DYOGA_SOURCE_DIR={sources["yoga"].as_posix()}', f'-DHARFBUZZ_SOURCE_DIR={sources["harfbuzz"].as_posix()}',
+               f'-DNATIVE_OUTPUT_DIR={output.as_posix()}', '-DCMAKE_BUILD_TYPE=Release', '-DBUILD_TESTING=ON']
     if args.generator:
         command.extend(['-G', args.generator])
     if classifier.startswith('windows-') and not args.generator and not os.environ.get('CMAKE_GENERATOR'):
