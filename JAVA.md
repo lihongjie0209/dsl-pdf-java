@@ -75,7 +75,8 @@ macOS 设置部署目标并记录实际依赖。ABI、版本及库 hash 均在�
 本机实际构建/运行只覆盖 **Linux x64**：CentOS 7 专用构建的两库最高要求 GLIBC **2.14**，
 已在 glibc 2.17 容器内通过完整 FFM/PDF 验收。Linux x64 CI 强制 `--max-glibc 2.17`；
 ARM64 当前使用 manylinux 2.28，不能沿用 x64 的 CentOS 7 结论。
-其他四个平台配置已准备，仍需远端 CI 实测。以每份包的 `manifest.json` 实际运行库
+五个平台已在独立仓库的 GitHub CI 中实际通过，详见 [CI 验收](CI-VALIDATION.md)。
+以每份包的 `manifest.json` 实际运行库
 审计为准，不能仅凭 classifier 宣称适合所有 Linux 发行版。
 
 CI 上传每个平台的预编译 native JAR、Java JAR、许可和测试证据；本仓库独立维护，不关联上游 Git 历史；当前未发布 Release。

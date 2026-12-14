@@ -38,7 +38,8 @@ python3 native/centos7/build.py --output build/native/linux-x64
 [构建与验证](https://github.com/lihongjie0209/dsl-pdf-java/actions/workflows/java-infrastructure.yml)覆盖 Linux x64/ARM64、Windows x64、macOS x64/ARM64。
 Linux x64 额外在独立 CentOS 7 容器中执行完整 FFM/PDF 验收。
 每个平台上传 Java JAR、native classifier JAR、许可和测试报告。
-CI 配置不等于所有平台已经通过；以实际 Actions 运行结果为准。
+五个平台及Java22/25对照已全部通过：[实际成功运行](https://github.com/lihongjie0209/dsl-pdf-java/actions/runs/49248043537)。
+验收范围、Windows条件跳过及产物说明见 [CI验收记录](CI-VALIDATION.md)。
 
 ## 能力和兼容范围
 
