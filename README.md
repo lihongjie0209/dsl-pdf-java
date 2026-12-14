@@ -18,7 +18,7 @@ Java 运行时无需 Node.js。
 ```
 
 从源码构建原生库还需 Python 3、CMake、C++20 编译器；消费预编译包不需要编译工具。
-Windows 使用 `gradlew.bat`。首版 [v0.1.0](https://github.com/lihongjie0209/dsl-pdf-java/releases/tag/v0.1.0) 已公开，Maven Central 正在同步。
+Windows 使用 `gradlew.bat`。首版 [v0.1.0](https://github.com/lihongjie0209/dsl-pdf-java/releases/tag/v0.1.0) 已公开，Maven Central 已发布：`cn.lihongjie:dsl-pdf-java:0.1.0`，见[发布验证记录](RELEASE-0.1.0.md)。
 
 ```kotlin
 dependencies {
