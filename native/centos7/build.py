@@ -3,6 +3,7 @@
 import argparse
 import importlib.util
 import json
+import os
 from pathlib import Path
 import platform
 import shutil
@@ -61,7 +62,7 @@ def main(argv=None):
         if not destination.exists() and existing.is_file() and native.sha256(existing)==pin['sha256']:
             destination.parent.mkdir(exist_ok=True);shutil.copyfile(existing,destination)
         native.verified_archive(engine,pin,cache/'archives')
-    run(['docker','run','--rm','--network','none',
+    run(['docker','run','--rm','--network','none','--user',f'{os.getuid()}:{os.getgid()}',
         '--mount',f'type=bind,src={repository},dst=/workspace,readonly',
         '--mount',f'type=bind,src={cache},dst=/native-cache',
         '--mount',f'type=bind,src={output},dst=/native-output',

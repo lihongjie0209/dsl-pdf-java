@@ -63,9 +63,10 @@ jobs:
       run: |-
         image=quay.io/pypa/manylinux_2_28_aarch64
         docker pull "$image"
-        docker run --rm -v "$PWD:/workspace" -w /workspace "$image" /bin/bash -lc '
+        docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/workspace" -w /workspace "$image" /bin/bash -lc '
           export PATH=/opt/python/cp312-cp312/bin:$PATH
-          python -m pip install cmake==3.31.6
+          python -m pip install --target /tmp/dsl-cmake cmake==3.31.6
+          export PATH=/tmp/dsl-cmake/cmake/data/bin:$PATH
           python native/build_native.py --output /workspace/build/native/linux-arm64 --platform linux-arm64 --max-glibc 2.28
         '
         docker image inspect --format='{{json .RepoDigests}}' "$image" > build/native/linux-arm64/container-digest.txt
@@ -90,7 +91,7 @@ jobs:
       run: ./gradlew --no-daemon -Pnative.classifier=${{ matrix.classifier }} check nativeJar :renderer-java:packagedSmoke
     - name: Test and package Windows libraries
       if: runner.os == 'Windows'
-      run: .\gradlew.bat --no-daemon -Pnative.classifier=${{ matrix.classifier }} check nativeJar :renderer-java:packagedSmoke
+      run: .\gradlew.bat --no-daemon "-Pnative.classifier=${{ matrix.classifier }}" check nativeJar :renderer-java:packagedSmoke
     - uses: actions/upload-artifact@v4
       if: success()
       with:
